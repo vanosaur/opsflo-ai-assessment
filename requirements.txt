@@ -1,0 +1,15 @@
+# Tested with Python 3.12 on macOS (Apple Silicon).
+# Only packages the project uses directly are pinned here; pip installs
+# their sub-dependencies automatically for the machine it runs on.
+
+# --- Shared by both tasks ---
+groq==1.7.0            # client for the Groq LLM API
+python-dotenv==1.2.4   # loads GROQ_API_KEY and settings from the .env file
+pydantic==2.14.4       # validates inputs and LLM outputs
+
+# --- Task 4: RAG assistant ---
+sentence-transformers==6.3.0   # embedding model (installs PyTorch)
+chromadb==1.5.9                # vector database
+
+# --- Testing ---
+pytest==9.2.0

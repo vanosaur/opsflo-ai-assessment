@@ -1,0 +1,26 @@
+# Python cache files (created automatically when code runs)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment: machine-specific, recreated on every machine
+.venv/
+venv/
+
+# Secrets: copy .env.example to .env and add your own key
+.env
+
+# Runtime data: rebuilt by running the apps
+task1-maintenance-agent/data/
+task4-maintenance-rag/chroma_db/
+*.db
+
+# Private study pack and checklist (travel in the zip, never committed)
+TODO_BEFORE_SUBMISSION.md
+START_HERE.md
+study_notes/
+
+# macOS and editor files
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,68 @@
+[
+  {
+    "question": "What are the signs that a centrifugal pump is cavitating?",
+    "expected": "answer",
+    "expected_source": "centrifugal_pump_troubleshooting.md"
+  },
+  {
+    "question": "What are the steps of the lockout/tagout procedure?",
+    "expected": "answer",
+    "expected_source": "lockout_tagout_procedure.md"
+  },
+  {
+    "question": "How should I grease the bearings of an electric motor?",
+    "expected": "answer",
+    "expected_source": "electric_motor_maintenance.md"
+  },
+  {
+    "question": "What current does a 4-20 mA transmitter loop show if a wire breaks?",
+    "expected": "answer",
+    "expected_source": "sensor_calibration.md"
+  },
+  {
+    "question": "Why might a conveyor belt run off-centre?",
+    "expected": "answer",
+    "expected_source": "conveyor_belt_maintenance.md"
+  },
+  {
+    "question": "What can cause hydraulic oil to overheat?",
+    "expected": "answer",
+    "expected_source": "hydraulic_system_maintenance.md"
+  },
+  {
+    "question": "Why should a pump's gland packing be allowed to drip a little?",
+    "expected": "answer",
+    "expected_source": "centrifugal_pump_troubleshooting.md"
+  },
+  {
+    "question": "How do I fix pump cavitation, and what is the part number of a replacement impeller?",
+    "expected": "partial",
+    "expected_source": "centrifugal_pump_troubleshooting.md",
+    "note": "The fix is covered; part numbers are not. The answer should say which part is missing."
+  },
+  {
+    "question": "What torque should I use for M16 bolts?",
+    "expected": "not_enough_info",
+    "note": "Maintenance-related, but not in the knowledge base."
+  },
+  {
+    "question": "What is the warranty period for our pumps?",
+    "expected": "not_enough_info",
+    "note": "Retrieves pump chunks, so the LLM's grounding rules must refuse it."
+  },
+  {
+    "question": "How often should compressor air filters be replaced?",
+    "expected": "not_enough_info",
+    "note": "Maintenance-related, but compressors are not covered."
+  },
+  {
+    "question": "How do I replace the battery in an electric forklift?",
+    "expected": "not_enough_info",
+    "note": "Maintenance-related, but forklifts are not covered."
+  },
+  {
+    "question": "Who won the 2022 FIFA World Cup?",
+    "expected": "not_enough_info",
+    "note": "Off-topic."
+  }
+]
